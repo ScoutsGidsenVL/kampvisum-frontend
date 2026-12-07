@@ -8,7 +8,7 @@ module.exports = {
       './node_modules/litepie-datepicker/dist/*.js'
     ],
     options: {
-      safelist: ['md:w-96', 'md:w-full']
+      safelist: ['md:w-96', 'md:w-full', 'w-5', 'h-5', 'w-8', 'h-8', 'w-10', 'h-10', 'w-20', 'h-20', 'text-white', 'text-lightGreen']
     }
   },
   darkMode: 'class', // or 'media' or 'class'
