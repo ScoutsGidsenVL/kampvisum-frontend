@@ -66,7 +66,7 @@ export default abstract class BaseApiRepository {
   }
 
   protected async getAuth(endpoint: string, config: AxiosRequestConfig = {}, publicCall: Boolean = false): Promise<any> {
-    const instance = publicCall && !store.getters['openid/isLoggedIn'] ? this.publicAxiosInstance : this.axiosInstance
+    const instance = publicCall && !store.getters.keycloak?.authenticated ? this.publicAxiosInstance : this.axiosInstance
     return await instance
       .get(endpoint, config)
       .then(function (result: AxiosResponse) {
@@ -80,7 +80,7 @@ export default abstract class BaseApiRepository {
   }
 
   protected async get(groupId: string, endpoint: string, config: AxiosRequestConfig = {}, publicCall: Boolean = false, signal?: AbortSignal): Promise<any> {
-    const instance = publicCall && !store.getters['openid/isLoggedIn'] ? this.publicAxiosInstance : this.axiosInstance
+    const instance = publicCall && !store.getters.keycloak?.authenticated ? this.publicAxiosInstance : this.axiosInstance
     
     // Add AbortSignal to config if provided
     if (signal) {
@@ -104,7 +104,7 @@ export default abstract class BaseApiRepository {
   }
 
   protected async getWithoutGroupId(endpoint: string, config: AxiosRequestConfig = {}, publicCall: Boolean = false): Promise<any> {
-    const instance = publicCall && !store.getters['openid/isLoggedIn'] ? this.publicAxiosInstance : this.axiosInstance
+    const instance = publicCall && !store.getters.keycloak?.authenticated ? this.publicAxiosInstance : this.axiosInstance
     return await instance
       .get(endpoint, config)
       .then(function (result: AxiosResponse) {
@@ -196,7 +196,7 @@ export default abstract class BaseApiRepository {
       ...config,
       responseType: 'blob',
     }
-    const instance = publicCall && !store.getters['openid/isLoggedIn'] ? this.publicAxiosInstance : this.axiosInstance
+    const instance = publicCall && !store.getters.keycloak?.authenticated ? this.publicAxiosInstance : this.axiosInstance
     return instance
       .get(this.parseEndpoint(groupId, endpoint), config)
       .then(function (result: AxiosResponse) {
