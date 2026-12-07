@@ -44,7 +44,7 @@
 </template>
 
 <script lang="ts">
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import { useSectionsHelper } from '../../helpers/sectionsHelper'
 import { useNavigation } from '../../composable/useNavigation'
 import { defineComponent, PropType } from 'vue'

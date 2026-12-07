@@ -19,7 +19,7 @@
 
 <script lang="ts">
 import { defineComponent } from 'vue'
-import { CustomInput, InputTypes } from 'vue-3-component-library'
+import { CustomInput, InputTypes } from '@/components/library'
 
 export default defineComponent({
   name: 'DeadlineCreateCard',

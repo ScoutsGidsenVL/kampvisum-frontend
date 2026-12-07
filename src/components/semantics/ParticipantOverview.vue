@@ -45,7 +45,7 @@
 import ParticipantSidebar from '../sideBars/ParticipantSideBar.vue'
 import { useNotification } from '@/composable/useNotification'
 import MemberSidebar from '../sideBars/MemberSidebar.vue'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import { defineComponent, ref, PropType } from 'vue'
 import Message, { ColorState } from './message.vue'
 import { Check } from '@/serializer/Check'

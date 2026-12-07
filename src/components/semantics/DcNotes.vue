@@ -6,7 +6,7 @@
 </template>
 
 <script lang="ts">
-import { InputTypes, CustomInput } from 'vue-3-component-library'
+import { InputTypes, CustomInput } from '@/components/library'
 import { useNotification } from '@/composable/useNotification'
 import { defineComponent, PropType, watch } from 'vue'
 import IEmptyCheck from '../icons/IEmptyCheck.vue'

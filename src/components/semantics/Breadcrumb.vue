@@ -59,7 +59,7 @@ import useGroupAndYears from '@/composable/useGroupAndYears'
 import useVisum from '@/composable/useVisum'
 import store from '@/store/store'
 import MasterConfig from '@/models/config/masterConfig'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import { useI18n } from 'vue-i18n'
 import useAuthHelper from '@/helpers/authHelper'
 

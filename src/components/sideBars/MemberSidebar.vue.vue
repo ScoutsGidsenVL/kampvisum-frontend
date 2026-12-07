@@ -49,12 +49,12 @@
 
 <script lang="ts">
 import { ParticipantCheckRepository } from '@/repositories/ParticipantCheckRepository'
-import { BaseSideBar, sideBarState, InputTypes, Loader } from 'vue-3-component-library'
+import { BaseSideBar, sideBarState, InputTypes, Loader } from '@/components/library'
 import { computed, defineComponent, PropType, ref, toRefs } from 'vue'
 import MemberSidebarItem from '../semantics/MemberSidebarItem.vue'
 import { useSelectionHelper } from '../../helpers/selectionHelper'
 import RepositoryFactory from '@/repositories/repositoryFactory'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import SearchInput from '../inputs/SearchInput.vue'
 import { Member } from '@/serializer/Member'
 import { Check } from '@/serializer/Check'

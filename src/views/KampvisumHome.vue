@@ -74,7 +74,7 @@
 </template>
 
 <script lang="ts">
-import { CustomButtonSmall, Warning, Loader } from 'vue-3-component-library'
+import { CustomButtonSmall, Warning, Loader } from '@/components/library'
 import CampCallToAction from '@/components/semantics/campCallToAction.vue'
 import CampSidebar from '../components/sideBars/CampSideBar.vue'
 import RepositoryFactory from '@/repositories/repositoryFactory'

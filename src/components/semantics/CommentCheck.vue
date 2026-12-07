@@ -7,7 +7,7 @@
 <script lang="ts">
 import { CommentCheckRepository } from '@/repositories/CommentCheckRepository'
 import { useNotification } from '../../composable/useNotification'
-import { InputTypes, CustomInput } from 'vue-3-component-library'
+import { InputTypes, CustomInput } from '@/components/library'
 import RepositoryFactory from '@/repositories/repositoryFactory'
 import { defineComponent, PropType, watch } from 'vue'
 import { Check } from '@/serializer/Check'

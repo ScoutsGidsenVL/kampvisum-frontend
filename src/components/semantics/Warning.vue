@@ -42,7 +42,7 @@
 </template>
 
 <script lang="ts">
-import { CustomButton, Loader } from 'vue-3-component-library'
+import { CustomButton, Loader } from '@/components/library'
 import { defineComponent } from 'vue'
 
 export default defineComponent({
