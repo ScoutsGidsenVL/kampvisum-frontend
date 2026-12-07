@@ -27,7 +27,7 @@
 </template>
 
 <script lang="ts">
-import { InputTypes, CustomInput } from 'vue-3-component-library'
+import { InputTypes, CustomInput } from '@/components/library'
 import RepositoryFactory from '@/repositories/repositoryFactory'
 import { useNotification } from '@/composable/useNotification'
 import { CampVisumRepository } from '@/repositories/CampVisumRepository'

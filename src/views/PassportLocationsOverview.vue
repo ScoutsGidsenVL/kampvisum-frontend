@@ -50,7 +50,7 @@ import { useI18n } from 'vue-i18n'
 import LocationListItem from '@/components/semantics/LocationListItem.vue'
 import { SubCategory } from '@/serializer/SubCategory'
 import { Check } from '@/serializer/Check'
-import { Loader } from 'vue-3-component-library'
+import { Loader } from '@/components/library'
 
 export default defineComponent({
   components: {

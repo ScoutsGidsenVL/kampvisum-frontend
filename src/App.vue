@@ -31,7 +31,7 @@
 </template>
 
 <script lang="ts">
-import { BasePage, ScoutsDummyBar, defineRules } from 'vue-3-component-library'
+import { BasePage, ScoutsDummyBar, defineRules } from '@/components/library'
 import NavigationSideBar from './components/sideBars/NavigationSideBar.vue'
 import Breadcrumb from './components/semantics/Breadcrumb.vue'
 import Notification from './components/semantics/Notification.vue'
@@ -40,7 +40,7 @@ import { defineComponent } from 'vue'
 import router from '@/router'
 import CustomFooter from './components/semantics/CustomFooter.vue'
 import { usePhoneHelper } from './helpers/phoneHelper'
-import { Loader } from 'vue-3-component-library'
+import { Loader } from '@/components/library'
 import { isLoggedIn } from './helpers/authHelper'
 
 export default defineComponent({

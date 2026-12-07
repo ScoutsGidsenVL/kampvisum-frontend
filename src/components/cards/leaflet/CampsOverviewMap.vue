@@ -32,7 +32,7 @@
 
 <script lang="ts">
 import { LMap, LTileLayer, LMarker, LIcon, LPopup, LControl } from '@vue-leaflet/vue-leaflet'
-import { CustomInput, CustomButtonSmall, Warning } from 'vue-3-component-library'
+import { CustomInput, CustomButtonSmall, Warning } from '@/components/library'
 import { defineComponent, ref, PropType } from 'vue'
 import ICenter from '@/components/icons/ICenter.vue'
 import CampCustomPopup from './CampCustomPopup.vue'

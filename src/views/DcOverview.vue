@@ -24,7 +24,7 @@
 <script lang="ts" setup>
 import DcMenu from '@/components/semantics/DcMenu.vue'
 import { useI18n } from 'vue-i18n'
-import { Loader } from 'vue-3-component-library'
+import { Loader } from '@/components/library'
 import { DcOverviewRepository } from '@/repositories/DcOverviewRepository'
 import RepositoryFactory from '@/repositories/repositoryFactory'
 import { ref, watch } from 'vue'

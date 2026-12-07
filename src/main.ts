@@ -2,7 +2,7 @@ import StaticFileRepository from './repositories/staticFileRepository'
 import RepositoryFactory from './repositories/repositoryFactory'
 import AuthRepository from './repositories/authRepository'
 import MasterConfig from './models/config/masterConfig'
-import 'vue-3-component-library/lib/index.css'
+import './assets/library.css'
 import { createI18n } from 'vue-i18n'
 const VueLuxon = require('vue-luxon')
 import store from './store/store'

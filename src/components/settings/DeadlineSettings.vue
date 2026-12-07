@@ -14,7 +14,7 @@
 
 <script lang="ts">
 import DeadlineCreateSidebar from '../sideBars/DeadlineCreateSidebar.vue'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import { defineComponent, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 

@@ -49,7 +49,7 @@
 import IChevonDown from '../icons/IChevonDown.vue'
 import { defineComponent, ref } from 'vue'
 import { LocationFilter } from '../../serializer/Filter'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import Cross from '../icons/Cross.vue'
 import { useI18n } from 'vue-i18n'
 import IChevonUp from '../icons/IChevonUp.vue'

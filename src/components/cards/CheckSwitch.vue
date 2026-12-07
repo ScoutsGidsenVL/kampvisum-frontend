@@ -49,7 +49,7 @@
 <script lang="ts">
 import ParticipantOverview from '../semantics/ParticipantOverview.vue'
 import LocationComponent from '../semantics/LocationComponent.vue'
-import { InputTypes, CustomInput } from 'vue-3-component-library'
+import { InputTypes, CustomInput } from '@/components/library'
 import OverviewFiles from '@/components/upload/overviewFiles.vue'
 import Message, { ColorState } from '../semantics/message.vue'
 import DateField from '@/components/semantics/DateField.vue'

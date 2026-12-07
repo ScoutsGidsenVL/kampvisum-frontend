@@ -57,7 +57,7 @@
 </template>
 
 <script lang="ts">
-import { BaseSideBar, sideBarState, InputTypes, CustomButtonSmall, CustomInput, CustomHeader } from 'vue-3-component-library'
+import { BaseSideBar, sideBarState, InputTypes, CustomButtonSmall, CustomInput, CustomHeader } from '@/components/library'
 import { LocationSearchRepository } from '../../repositories/locationSearchRepository'
 import { FileCheckRepository } from '@/repositories/FileCheckRepository'
 import { computed, defineComponent, PropType, ref, toRefs } from 'vue'

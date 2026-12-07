@@ -53,7 +53,7 @@ import { SubCategory } from '@/serializer/SubCategory'
 import { Check } from '@/serializer/Check'
 import { useDateHelper } from '@/helpers/dateHelper'
 import axios from 'axios'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 
 export default defineComponent({
   components: {

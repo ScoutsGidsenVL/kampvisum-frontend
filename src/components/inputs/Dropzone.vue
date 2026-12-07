@@ -113,7 +113,7 @@
   import { onMounted, ref, defineComponent, PropType } from 'vue'
   import MasterConfig from '@/models/config/masterConfig'
   import { FileItem } from '@/serializer/FileItem'
-  import {Loader} from 'vue-3-component-library'
+  import {Loader} from '@/components/library'
   import store from '@/store/store'
   import Dropzone from 'dropzone'
   const delay = require('delay');

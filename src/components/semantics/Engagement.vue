@@ -81,7 +81,7 @@
 
 <script lang="ts">
 import { EngagementRepository } from '@/repositories/EngagementRepository'
-import { CustomButtonSmall } from 'vue-3-component-library'
+import { CustomButtonSmall } from '@/components/library'
 import RepositoryFactory from '@/repositories/repositoryFactory'
 import {CampVisumRepository} from '@/repositories/CampVisumRepository'
 import IEmptyCheck from '@/components/icons/IEmptyCheck.vue'

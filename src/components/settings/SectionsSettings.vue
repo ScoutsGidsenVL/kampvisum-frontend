@@ -46,7 +46,7 @@
 </template>
 
 <script lang="ts">
-import { CustomButtonSmall, Loader, Warning } from 'vue-3-component-library'
+import { CustomButtonSmall, Loader, Warning } from '@/components/library'
 import { SectionsRepository } from '@/repositories/SectionsRepository'
 import { GroupRepository } from '@/repositories/groupRepository'
 import RepositoryFactory from '@/repositories/repositoryFactory'

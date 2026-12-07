@@ -90,7 +90,7 @@ import { defineComponent, ref } from 'vue'
 import { Visum } from '@/serializer/Visum'
 import { Check } from '@/serializer/Check'
 import { useI18n } from 'vue-i18n'
-import { Loader } from 'vue-3-component-library'
+import { Loader } from '@/components/library'
 
 export default defineComponent({
   components: {
